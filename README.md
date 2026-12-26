@@ -101,7 +101,7 @@ WantedBy=multi-user.target
 **Скриншот интерфейса Grafana (профиль пользователя):**
 
 
-![Интерфейс Grafana](<img width="1969" height="994" alt="image" src="https://github.com/user-attachments/assets/cdc28b89-3feb-46e3-ba36-488d7d3dbb0b" />
+![Интерфейс Grafana](<img width="1969" height="994" alt="grafana_dashbord" src="https://github.com/user-attachments/assets/694538b2-779e-4c19-907c-b1f3ff41f5bf" />
 )
 
 
