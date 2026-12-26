@@ -89,8 +89,8 @@ WantedBy=multi-user.target
 
 **Скриншот вкладки `Status -> Targets`:**
 
-![Таргеты Prometheus](<img width="2477" height="728" alt="targets" src="https://github.com/user-attachments/assets/9d2f44dd-36a3-4854-9c0a-0fc2aecf4d3e" />
-)
+![Таргеты Prometheus]
+(<img width="2477" height="728" alt="targets" src="https://github.com/user-attachments/assets/9d2f44dd-36a3-4854-9c0a-0fc2aecf4d3e" />)
 
 
 ---
