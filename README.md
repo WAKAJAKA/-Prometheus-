@@ -97,11 +97,12 @@ WantedBy=multi-user.target
 
 1. Установлен и запущен сервис `grafana-server`.
 2. В настройках профиля указаны ФИО пользователя.
-
+3. Добавлен Дашборд Node_exporter
 **Скриншот интерфейса Grafana (профиль пользователя):**
 
 
-![Интерфейс Grafana](<img width="701" height="339" alt="user" src="https://github.com/user-attachments/assets/65f0da55-75c1-4212-89be-3e13dfd57d7f" />)
+![Интерфейс Grafana](<img width="1969" height="994" alt="image" src="https://github.com/user-attachments/assets/cdc28b89-3feb-46e3-ba36-488d7d3dbb0b" />
+)
 
 
 ****Для R-Hell подобный ОС включен firewall и сделан проброс порторв
