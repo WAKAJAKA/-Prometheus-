@@ -1,3 +1,4 @@
+<img width="701" height="339" alt="user" src="https://github.com/user-attachments/assets/b8b851e3-4b5c-4a76-bdc4-25f182a1c28b" />
 # Домашнее задание к занятию "`Название занятия`" - `Фамилия и имя студента`
 
 
