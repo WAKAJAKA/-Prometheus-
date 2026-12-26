@@ -1,3 +1,4 @@
+<img width="701" height="339" alt="user" src="https://github.com/user-attachments/assets/372d5e63-28e3-4c46-bf65-dde40adbcc66" />
 <img width="701" height="339" alt="user" src="https://github.com/user-attachments/assets/b8b851e3-4b5c-4a76-bdc4-25f182a1c28b" />
 # Домашнее задание к занятию "`Название занятия`" - `Фамилия и имя студента`
 
@@ -42,6 +43,7 @@ prometheus:x:1001:1001::/home/prometheus:/usr/sbin/nologin
 /etc/systemd/system/prometheus.service
 
 **Результат проверки (`systemctl status prometheus`):**
+<img width="783" height="194" alt="image" src="https://github.com/user-attachments/assets/b32351c3-671d-4a1a-909b-2e18c0adb7a5" />
 
 ![Статус сервиса Prometheus](
 )
@@ -69,7 +71,8 @@ WantedBy=multi-user.target
 
 **Результат проверки (`systemctl status node-exporter`):**
 
-![Статус сервиса Node Exporter](
+![Статус сервиса Node Exporter](<img width="838" height="211" alt="image" src="https://github.com/user-attachments/assets/cce83243-6d88-4b82-b579-c29f884552c4" />
+
 )
 
 ---
@@ -82,12 +85,14 @@ WantedBy=multi-user.target
 **Скриншот вкладки `Status -> Configuration`:**
 
 ![Конфигурация Prometheus](
-)
+)<img width="701" height="339" alt="configuration" src="https://github.com/user-attachments/assets/a8bedf68-2c8d-47d6-aec0-42d2dabe00e7" />
+
 
 **Скриншот вкладки `Status -> Targets`:**
 
 ![Таргеты Prometheus](
-)
+)<img width="2551" height="471" alt="image" src="https://github.com/user-attachments/assets/d636e76a-238b-4934-ab17-540669c6d167" />
+
 
 ---
 
@@ -97,6 +102,12 @@ WantedBy=multi-user.target
 2. В настройках профиля указаны ФИО пользователя.
 
 **Скриншот интерфейса Grafana (профиль пользователя):**
+<img width="701" height="339" alt="user" src="https://github.com/user-attachments/assets/65f0da55-75c1-4212-89be-3e13dfd57d7f" />
 
-![Интерфейс Grafana](
+![Интерфейс Grafana](![Uploading user.png…]()
+
 g)
+
+Для R-Hell подобный ОС включен firewall и сделан проброс порторв
+firewall-cmd --zone=public --add-port=3000/tcp и других сервисов
+
