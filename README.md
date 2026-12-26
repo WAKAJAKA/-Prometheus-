@@ -102,11 +102,10 @@ WantedBy=multi-user.target
 2. В настройках профиля указаны ФИО пользователя.
 
 **Скриншот интерфейса Grafana (профиль пользователя):**
-<img width="701" height="339" alt="user" src="https://github.com/user-attachments/assets/65f0da55-75c1-4212-89be-3e13dfd57d7f" />
 
-![Интерфейс Grafana](![Uploading user.png…]()
 
-g)
+![Интерфейс Grafana](<img width="701" height="339" alt="user" src="https://github.com/user-attachments/assets/65f0da55-75c1-4212-89be-3e13dfd57d7f" />)
+
 
 Для R-Hell подобный ОС включен firewall и сделан проброс порторв
 firewall-cmd --zone=public --add-port=3000/tcp и других сервисов
