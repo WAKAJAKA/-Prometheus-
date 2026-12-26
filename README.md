@@ -103,6 +103,7 @@ WantedBy=multi-user.target
 
 ![Интерфейс Grafana](<img width="1969" height="994" alt="grafana_dashbord" src="https://github.com/user-attachments/assets/694538b2-779e-4c19-907c-b1f3ff41f5bf" />
 )
+<img width="1969" height="994" alt="grafana_dashbord" src="https://github.com/user-attachments/assets/4f531bce-4789-4109-b0fe-0e5ea22226ac" />
 
 
 ****Для R-Hell подобный ОС включен firewall и сделан проброс порторв
