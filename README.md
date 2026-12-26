@@ -104,6 +104,6 @@ WantedBy=multi-user.target
 ![Интерфейс Grafana](<img width="701" height="339" alt="user" src="https://github.com/user-attachments/assets/65f0da55-75c1-4212-89be-3e13dfd57d7f" />)
 
 
-Для R-Hell подобный ОС включен firewall и сделан проброс порторв
+****Для R-Hell подобный ОС включен firewall и сделан проброс порторв
 firewall-cmd --zone=public --add-port=3000/tcp и других сервисов
 
