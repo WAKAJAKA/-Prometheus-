@@ -1,5 +1,4 @@
-<img width="701" height="339" alt="user" src="https://github.com/user-attachments/assets/372d5e63-28e3-4c46-bf65-dde40adbcc66" />
-<img width="701" height="339" alt="user" src="https://github.com/user-attachments/assets/b8b851e3-4b5c-4a76-bdc4-25f182a1c28b" />
+
 # Домашнее задание к занятию "`Название занятия`" - `Фамилия и имя студента`
 
 
@@ -24,7 +23,7 @@
 
 # Домашнее задание к занятию «Система мониторинга Prometheus» (Lesson 9.4)
 
-**Выполнил:** [Ваши Фамилия Имя Отчество]
+**Выполнил:** Когут И.В
 
 ---
 
