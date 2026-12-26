@@ -83,14 +83,12 @@ WantedBy=multi-user.target
 
 **Скриншот вкладки `Status -> Configuration`:**
 
-![Конфигурация Prometheus](
-)<img width="701" height="339" alt="configuration" src="https://github.com/user-attachments/assets/a8bedf68-2c8d-47d6-aec0-42d2dabe00e7" />
-
+![Конфигурация Prometheus](<img width="789" height="768" alt="image" src="https://github.com/user-attachments/assets/c89bb052-ca06-40e3-83ca-04bb6d88e757" />
+)
 
 **Скриншот вкладки `Status -> Targets`:**
 
-![Таргеты Prometheus](
-)<img width="2551" height="471" alt="image" src="https://github.com/user-attachments/assets/d636e76a-238b-4934-ab17-540669c6d167" />
+![Таргеты Prometheus](<img width="2551" height="471" alt="image" src="https://github.com/user-attachments/assets/d636e76a-238b-4934-ab17-540669c6d167" />)
 
 
 ---
